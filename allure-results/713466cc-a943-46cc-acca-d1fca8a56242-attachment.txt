@@ -1,0 +1,2 @@
+❌ [FAIL  2026-01-12T09:19:22.340Z] [Booking Amendment] Required row not found: Invoice + OPEN
+❌ [FAIL  2026-01-12T09:21:50.516Z] [Cancellation of Amendment] Required row not found: Invoice + OPEN

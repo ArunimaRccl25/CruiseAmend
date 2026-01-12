@@ -1,0 +1,1 @@
+❌ [FAIL  2026-01-12T09:45:43.995Z] [Booking Amendment] Required row not found: Invoice + OPEN

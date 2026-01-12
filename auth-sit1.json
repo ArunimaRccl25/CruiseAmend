@@ -1,0 +1,435 @@
+{
+  "cookies": [
+    {
+      "name": "companyId",
+      "value": "YmFzZQ==",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/iTravel/production/static/7.0.303/en_US/base/pages/product/dashboard",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "companyId",
+      "value": "YmFzZQ==",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/iTravel/production/icomm/sprout/localization/bundles",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "companyId",
+      "value": "YmFzZQ==",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/iTravel/production/static/7.0.303/en_US/base/pages",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "companyId",
+      "value": "YmFzZQ==",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/iTravel/production/static/1.0/default/base/pages",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "companyId",
+      "value": "YmFzZQ==",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/iTravel/production/icomm/services/settings",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "companyId",
+      "value": "YmFzZQ==",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/iTravel/production/icomm/sprout",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "JSESSIONID",
+      "value": "ED10E7CAAC6D1B991083F684FDD822C7",
+      "domain": "stg-login.rccl.com",
+      "path": "/access",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "originalRedirectUri",
+      "value": "https://sit1.royalx.rccl.com/auth/oauth/authorize?response_type=code&client_id=iTravelClient&scope=any&state=c3Byb3V0LGh0dHBzOi8vc2l0MS5yb3lhbHgucmNjbC5jb20vaVRyYXZlbC9wcm9kdWN0aW9uL3N0YXRpYy8xLjAvZGVmYXVsdC9iYXNlL3BhZ2VzL2luZGV4Lmh0bWwsYmFzZSw2NjQ4YzMyMmJjNDZiODRi&redirect_uri=https://sit1.royalx.rccl.com/iTravel/login/oauth2/code/&appId=iTravelApp&continue",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/auth",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SESSION",
+      "value": "YjlhMjMwZmItZjcyZi00MWZjLTkwNzMtZDk3Yjc5MWM3MjMz",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/auth",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "companyId",
+      "value": "YmFzZQ==",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "BIGipServerstg-login.rccl.com",
+      "value": "629700106.64288.0000",
+      "domain": "stg-login.rccl.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "amlbcookie",
+      "value": "01",
+      "domain": ".rccl.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "x-ms-gateway-slice",
+      "value": "estsfd",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "stsservicecookie",
+      "value": "estsfd",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AADSSO",
+      "value": "NA|NoExtension",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SSOCOOKIEPULLED",
+      "value": "1",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1764736196,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-l2waUINA0f4",
+      "value": "AQABCQEAAABlMNzVhAPUTrARzfQjWPtKYIdf_0JiOXVCePRAjZWkSqaM47u64AOOL_LIQfFhYAfZyBb95F26-_TmpUFwLfwq0n65ghgJdfmWZSQ1rUhiUNCNLKSkIAeiWKOxosK_6c-dl5bUyE1WrL4pnsmBzZ0zCoJp730nmwRuhAbFqSOoTSAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MicrosoftApplicationsTelemetryDeviceId",
+      "value": "eb3e3f3c-5e5a-4b87-915b-07e025f724e3",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1796272138.518924,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "brcap",
+      "value": "0",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1798432136,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "x-ms-gateway-slice",
+      "value": "estsfd",
+      "domain": "autologon.microsoftazuread-sso.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "stsservicecookie",
+      "value": "estsfd",
+      "domain": "autologon.microsoftazuread-sso.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fpc",
+      "value": "Aoe7tuw0lu9NgRGqHR2-01xA9ERsAQAAAImzweAOAAAA",
+      "domain": "autologon.microsoftazuread-sso.com",
+      "path": "/",
+      "expires": 1767328139.152291,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx",
+      "value": "PAQABBwEAAABlMNzVhAPUTrARzfQjWPtKAt8XVPjGkFdKX8VGodn31oajb3Czt5sHLqQ4O3JZvlyRxb2EBA1Saxim4cvLSu-idE5uhh0R8vgkWWcMyfGGbiVkw6lent-i1K6_2qsYUwsmFmGRASufe117bflT3jBs4gmQe7jaTzlc_BpEI8X-mLRRbcnXFlq4d8YEnTP_OkEgAA",
+      "domain": ".autologon.microsoftazuread-sso.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "wlidperf",
+      "value": "FR=L&ST=1764736138155",
+      "domain": ".microsoftonline.com",
+      "path": "/",
+      "expires": 1798432138,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ESTSAUTHLIGHT",
+      "value": "+00b79819-9c99-16ab-d94a-7f99a19702c3",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx",
+      "value": "PAQABBwEAAABlMNzVhAPUTrARzfQjWPtK9-giZT8qDIieh0oJqcHIzYqCGpbsIWokj12r3ivI_5bV668xFQxFRhVL6Bn7_PpsXSsKCojoqu5EpuzDbz_YVspHiBoWxvUhUzpxoXuHdP_gRLVpfE4OK6F99lRKNGxnJnd4MfuDgyE_ESKigFbEgcR0vbhjh1xVDfzcYnamq0cgAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-2Jlm1UuMwkk",
+      "value": "AQABCQEAAABlMNzVhAPUTrARzfQjWPtK1-0cHU2EWh75i5Lnk_zHW50yapWkhCJOe38ocgeDgnlTxWyo5KEEKnoBY6kPDL3RjCqy3zVcickiel6P8qCkpc5mTrh7QU0aErpWzuHgjCrlv7nXgJo-v983dsfvDct4oPVa8yDgFTBaPwA09Zk0giAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uaid",
+      "value": "83d3560ea1c147a7a70978ca115f46ab",
+      "domain": ".login.live.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MSPRequ",
+      "value": "id=N&lt=1764736138&co=2",
+      "domain": ".login.live.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MC1",
+      "value": "GUID=6878dec27cbd4b8daea58f717180bf79&HASH=6878&LV=202512&V=4&LU=1764736138723",
+      "domain": ".microsoft.com",
+      "path": "/",
+      "expires": 1796272138.733043,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MS0",
+      "value": "5e6865966568458596446384aec841b6",
+      "domain": ".microsoft.com",
+      "path": "/",
+      "expires": 1764737938.733133,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "mBI4uj+hgOTBhnLcu5bqlC|1764736138422|1764736139160",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1764737939,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MSFPC",
+      "value": "GUID=6878dec27cbd4b8daea58f717180bf79&HASH=6878&LV=202512&V=4&LU=1764736138723",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1796272141.366724,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ESTSAUTHPERSISTENT",
+      "value": "1.AS0AuEOqHAm_tkibPL1aVv7AGbdWkMv5WVNHlIqayRLoeYz3APYtAA.AgABFwQAAABlMNzVhAPUTrARzfQjWPtKAwDs_wUA9P90S_x_aN_ljlE-p-aP89gwk8clfCd5gMJ17aDzmEKUKqTflO1bWTeuLmNxC9m8UXgfu_6L38Ikc91tPNZ1AhSHLrh76SZT4YgaxHYp1A_YUiQJraosmeNKTCCD-ikf2X5pIyW6DWKR1iQ_Lu40weoJ6-nrsEz6r_VfZpOF2rq6HKsVwDnZ7eNj83binUiZjrX68zIw7IGncgPkDyZHTYmGol6DBcJj56NruFtl_rHiw62JQiZo1lPpJpJCCmU5CHEFvl0uPXWt3JweYJZ3oh7xV9Tmqs99GcEVtJWoe2pzkdVYMrA7P7RgJXB0scm8kWIongh_0QKdjGU3ZNBUKcNiBCEFvUmk9gv0FpkPqex2BjEhAKxHcFPODQ1KjU8JXvisGeerI4DgcWyKVpL71A8Q9rNO4hTPthjjRELXgA6Uivj8G1SN13_26bTHkEb6G0sS6qhzsUJtLhSBZvCF_uo8",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1772512163.909714,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ESTSAUTH",
+      "value": "1.AS0AuEOqHAm_tkibPL1aVv7AGbdWkMv5WVNHlIqayRLoeYz3APYtAA.AgABFwQAAABlMNzVhAPUTrARzfQjWPtKAwDs_wUA9P-AspFvO3K-LAIwExAZdrwdyw4_FbET-BLsilRCWCED_wtUa163joATvO8mHrhEgl4FrN2XyM_tywicd5tWJcSu6u_Iptte3WScqwGJbcNFp5W1C_xyAHOh7_yRx65usmejbYbaVJxGX03F73WU_Ch5A_QcME6b9CHbKZAzQk2Zx8pV7_HF7gDiurULbnX-eT_Q_xmyMAeWlUKXMSq24eiZ0C2ZaY9qLR7YdY722sQvyOvLglOzqoygUQvaU7OOcmUaZzW1sGFeFsVbojKoyu6J2tfvuB9JZh-2JtngFM-o1ysbB_EZHueEDi7UopkFeE_slZ1Uk-zjYmolWp_tldU3no8uB2-00r68qU_9EnOxiplHNUoQv_BguhiRW9Jpwvrh7dZjDzCQ-sbsT_gc2_av95lGpWXuaAhdFqp0angvoMVJakVHcvL2I-lUgcy3-9W8I88FMTcMF5nerkLLMaurFUuW7m0FV-zjPWHsPF7NkXId0fIMgveOlNbcfLw_ssbQ3L1oLIZGHVQc0ShCtujOCoHL0Iq6DIhMH7LszPAvLRjBJUVb_fTYV592BkOnRg20-qPrF_Ojf3uK9B51_VR5aTqQiPYfCkXRmL2BWM43-bNR9FGLeHVsFcF1P8l3MpBqPdx2LgDXiD31IQZUqmNTvT3JyAmdI7PYoxac2MLCdp9PwVK1mJDU6dJ9yczUrLETr0mYko4kMqWgUQ63",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "buid",
+      "value": "1.AS0AuEOqHAm_tkibPL1aVv7AGbdWkMv5WVNHlIqayRLoeYz3APYtAA.AQABGgEAAABlMNzVhAPUTrARzfQjWPtKYSDq8KlQChq_t1MEtRlNOqJpaqb9Zr66vHUYYEg-bjQGnrVqL7cfZboYuAPS6MCspqVDpRXk2LsB3r0ApDn2OSZ0y1_05pmiMBrP5FE_i8BxN1grpnNLL8BV7m6Pahwh_xAoOXCrfhFHVAejfRaIErAuHi9T7sUM10pPfNLlHvUgAA",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1767328163.910127,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CCState",
+      "value": "RWhJS0VGWFhnNzNiOGRCS2p5MmNycXlJWmlnPQ==",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1765600163.910225,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SignInStateCookie",
+      "value": "CAgABFgIAAABlMNzVhAPUTrARzfQjWPtKAwDs_wUA9P9WA62qp1zcls-kwoeFyxQoWpv-zK4SYsOGiHQpn4_Jch1tZGzC_i5TNlWoJqgv4Xd8vOnzGYAI6c3t48l3iYZ90iJTygRdQExsBM3HwYO23QulWeo0Qmzb8GgomY7ZVkFZ985xV8uWcpHt5iTxCJZClLTDR5cHuu_YpIQ5XAZyJgT5-GqkaH_2CehpeGcFpr9azXUf7UXeDEpAziC45qZndJyCpJE_Gvtw3bZ_G-Q4VxXbpduyW5NESi0LhBMaNqg4MuYlGyNsoZmzl3yKbPoPPiBAcrzp-kUOMernpfFj-pyHvLbdT68CjAN7x-lOOylQTCAMiDg",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fpc",
+      "value": "Ajonlb0ePmlBmFNJwn6OWdeHE76eAQAAAIizweAOAAAA8JosEAEAAACKs8HgDgAAAB5lA9EBAAAAo7PB4A4AAAA",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1767328163.910326,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "loginCookie",
+      "value": "s0NySieJ-_NuT4TX5-HMPfPaqpw.*AAJTSQACMDIAAlNLABx5SlF5RkovaXd3aWZMWFJMSWNWS3hxeWpuaDA9AAR0eXBlAANDVFMAAlMxAAIwMQ..*",
+      "domain": ".rccl.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "x-session-token-time",
+      "value": "1764736165798",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "x-session-token",
+      "value": "NrtztIjKUdFNw/N7TrDMGzRVIlfqhOU4iZ2lCR8bcF8imT8EMyrz/0QGGEIi+Z3tmY68/JNlCfz3LC+S2frSJQCuMXsISQMrs+vJWh8ixMqJBydfZha1YErHtvSajw2h12YwTQAH8NADJ46XEIXImbJlIY4/kDOdh/WI/HdBdQaVIqUZrcv6liObgupR3vym8tBA/7HrqAyDhV0ByJDTL4qPiOGVMVIdZkcBTNW3uzpex24by50+x4rs6QyazHHVaN1NkHOuzOUejsaYnLom4b6MNdVJ8czQ9EjxuW+LrtspGJVcNBbAGZi/4UN+WiAT1urTCJwZxdPseGiVkmfgz+eZG1ddJSw9D23kB4QdrQS5m1tg0eCci+dt8WVIZkkMD7MpvQ1grTrSEv1Acchh3LhHaQq+A5T6sh/zbsHDxNSREVpHmPRVCPRxismpLEx6kPjRORN4piwwuqpRQSKHHnGgdKCOjaMKg7fwiLrPs8Odn2IlkqU7HBcr8PRA8Becmvesrdw/CmpQ0Do4ymacEQNZNRY1NEq99FkaY2iz/61tlMVgWaZMm2Itc5carHRxqwLldeW7Q7X4XomU7OibZceLiidoq9aInIhAiXrMIDuuHxMPLcDSBbVyC8LKRdqgOMppRQstEXrgyPKhkwhEiljf0Y9EooVIALqMquXYJCM9dGzB80/6fSh0AB6yGcj214tF7mNSVuXmmI17Ebxj/HQToFcYCHpPI0gkLuXBqmVS8axlALSF5vSw148n/K3xq0YCrzg0Jh/q0vgcuPUin1yo5+E+o1FEOgfqXKw/hVolntH7JM3AJ2vqx/AMLo7lSjw2HaSicUc5vztdP5F3xaf3wL7Ak0T8ohv2TqqeOBZsTjDir55MSNSapd0otcN6NjReCvDiPWt9pDpVcNp1snXL6++B90DrXhm1tNJ0IqxS8D6sxZaa0qLTNEx6Q266GcBo+ENogWbnQpZooVgTyWz4hckgR/Q8kikYEl09bqKiljIY/KiNx/qlvXXzmGwjyNSUIRv83FivGRJHS9dRqiYwFwM+dR1zoQdEb1YY56Exk9ASQ8P3ViqJd5xNAzVZAfZ7Ga3KrOKFjcKp6cpbgBuPD2xpgcdVy4ao+kNG3LSYu0CmFJGh3uwIPMvJ61RjSTnYBsyKWHJckZdMsPY1UculLlvwtUpUsjS+gWXqlNWV1G3Zm+bgyWoUhfkmyezpoXZq4+p8LZuYCDT+qYxNdrgmI3n45hEfE763zf47zCAEOCjfXOlldVRwzbd3IRIeP6Ey4NciSXtdr7xyXKHhxt/tujtWYvOdMkTFgWj5HLARl+7T5Dqk0disaMfdtCuPYdHuGdeejioDAQfSS52LRKCzjyHF86WthA0fhbIPhzDJ7U/K05PHYPW2a+tM4Oq1R25foC44QRSia/OAc0hZGs4Kx+iUI2R+jC7IiQL1e3lHxLOnY6dXxvOYJc5cxQaAmif6H5aeGsSSDYaUhiLqsZd1EBHibJlwUMcSO9LswmRhSGP5qTIZka8aHr0BmpI4ie723kciUrY/4FqajACQOOTTRvjQySYvBcpxpSc9NhA2MSyOS0NWfwK5oXRNeelij1g+qnUN29xTnlVBajFFZ/8xavZKE8pRlYCVszVp/Vipd+OpbsJ1Gen2xj0a++b9bKJbwQlNyucLpwghDT+nm6QsCP+Oe0zD70AvUgYVy0LAEp+cT2PHF8bYjdD6rkkI2LOw2wtGFuzvYifVO87k+nYydrLYQwv2SEau0MvuU4l9aZFVgGEZuMug97Pt9dfP9brI4Tyx95ypY4kbAZlhow==",
+      "domain": "sit1.royalx.rccl.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://stg-login.rccl.com",
+      "localStorage": [
+        {
+          "name": "i18nextLng",
+          "value": "en-US"
+        }
+      ]
+    }
+  ]
+}

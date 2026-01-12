@@ -1,0 +1,10 @@
+{
+  "envName": "sit1",
+  "product": "Activity",
+  "bookingId": "BQ2222",
+  "location": "Miami",
+  "currency": "EUR",
+  "paymentMethod": "Cash",
+  "amendedItemName": "JAN5",
+  "amendedItemType": "Hotel"
+}

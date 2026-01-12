@@ -1,0 +1,857 @@
+[
+  {
+    "env": "SIT1",
+    "step": "Open Selling App",
+    "duration_ms": 3278
+  },
+  {
+    "env": "SIT1",
+    "step": "Retrieve Booking",
+    "duration_ms": 3199
+  },
+  {
+    "env": "SIT1",
+    "step": "Enter Booking ID",
+    "duration_ms": 11060
+  },
+  {
+    "env": "SIT1",
+    "step": "Click search",
+    "duration_ms": 7386
+  },
+  {
+    "env": "SIT1",
+    "step": "Select Location",
+    "duration_ms": 6589
+  },
+  {
+    "env": "SIT1",
+    "step": "Hotel Search initated",
+    "duration_ms": 3345
+  },
+  {
+    "env": "STAGING2",
+    "step": "Open Selling App",
+    "duration_ms": 3211
+  },
+  {
+    "env": "STAGING2",
+    "step": "Retrieve Booking",
+    "duration_ms": 6239
+  },
+  {
+    "env": "STAGING2",
+    "step": "Enter Booking ID",
+    "duration_ms": 3284
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click search",
+    "duration_ms": 3239
+  },
+  {
+    "env": "STAGING2",
+    "step": "Select Location",
+    "duration_ms": 6733
+  },
+  {
+    "env": "STAGING2",
+    "step": "Hotel Search initated",
+    "duration_ms": 3326
+  },
+  {
+    "env": "STAGING2",
+    "step": "Open Selling App",
+    "duration_ms": 3199
+  },
+  {
+    "env": "STAGING2",
+    "step": " Click Retrieve Booking Tab",
+    "duration_ms": 6748
+  },
+  {
+    "env": "STAGING2",
+    "step": "Enter Booking ID",
+    "duration_ms": 3232
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click search",
+    "duration_ms": 3279
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click add items",
+    "duration_ms": 6114
+  },
+  {
+    "env": "STAGING2",
+    "step": "Wait for hotel option appear",
+    "duration_ms": 128
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click on hotel",
+    "duration_ms": 4950
+  },
+  {
+    "env": "STAGING2",
+    "step": "Fill locaton",
+    "duration_ms": 3265
+  },
+  {
+    "env": "STAGING2",
+    "step": "Try to read the popup ID the input owns",
+    "duration_ms": 139
+  },
+  {
+    "env": "STAGING2",
+    "step": "Hotel Search initated",
+    "duration_ms": 3283
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click continue on select passenger",
+    "duration_ms": 3405
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click save and continue on pass.info",
+    "duration_ms": 3467
+  },
+  {
+    "env": "STAGING2",
+    "step": " Inconsistency popup detected",
+    "duration_ms": 59
+  },
+  {
+    "env": "STAGING2",
+    "step": "procced with Inconsistency",
+    "duration_ms": 3205
+  },
+  {
+    "env": "STAGING2",
+    "step": "procced to booking ",
+    "duration_ms": 3139
+  },
+  {
+    "env": "STAGING2",
+    "step": "payment header detected ",
+    "duration_ms": 94
+  },
+  {
+    "env": "STAGING2",
+    "step": " select cash option ",
+    "duration_ms": 3307
+  },
+  {
+    "env": "STAGING2",
+    "step": " add cash option ",
+    "duration_ms": 3218
+  },
+  {
+    "env": "STAGING2",
+    "step": " add cash popup ",
+    "duration_ms": 3352
+  },
+  {
+    "env": "STAGING2",
+    "step": " remove payment card ",
+    "duration_ms": 3158
+  },
+  {
+    "env": "STAGING2",
+    "step": " Proceed to Booking (after payment) ",
+    "duration_ms": 3221
+  },
+  {
+    "env": "STAGING2",
+    "step": " click on Confirm  and exit",
+    "duration_ms": 3682
+  },
+  {
+    "env": "STAGING2",
+    "step": " click Retrieve Bookings again ",
+    "duration_ms": 3656
+  },
+  {
+    "env": "STAGING2",
+    "step": " Fill Booking ID  ",
+    "duration_ms": 3267
+  },
+  {
+    "env": "STAGING2",
+    "step": " Search and wait  ",
+    "duration_ms": 3359
+  },
+  {
+    "env": "STAGING2",
+    "step": "load amended items  ",
+    "duration_ms": 3
+  },
+  {
+    "env": "STAGING2",
+    "step": "cancel amended items  ",
+    "duration_ms": 3523
+  },
+  {
+    "env": "STAGING2",
+    "step": "save and continue the cancellation  ",
+    "duration_ms": 5770
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to Selling App  ",
+    "duration_ms": 4697
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to Accounting module ",
+    "duration_ms": 7885
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to customer enquiries",
+    "duration_ms": 3109
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to customer transaction list",
+    "duration_ms": 3121
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click view transaction list",
+    "duration_ms": 3090
+  },
+  {
+    "env": "STAGING2",
+    "step": "Open Selling App",
+    "duration_ms": 3250
+  },
+  {
+    "env": "STAGING2",
+    "step": " Click Retrieve Booking Tab",
+    "duration_ms": 6967
+  },
+  {
+    "env": "STAGING2",
+    "step": "Enter Booking ID",
+    "duration_ms": 3263
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click search",
+    "duration_ms": 3311
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click add items",
+    "duration_ms": 6112
+  },
+  {
+    "env": "STAGING2",
+    "step": "Wait for hotel option appear",
+    "duration_ms": 148
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click on hotel",
+    "duration_ms": 4653
+  },
+  {
+    "env": "STAGING2",
+    "step": "Fill locaton",
+    "duration_ms": 3255
+  },
+  {
+    "env": "STAGING2",
+    "step": "Try to read the popup ID the input owns",
+    "duration_ms": 132
+  },
+  {
+    "env": "STAGING2",
+    "step": "Hotel Search initated",
+    "duration_ms": 3278
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click continue on select passenger",
+    "duration_ms": 3300
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click save and continue on pass.info",
+    "duration_ms": 3418
+  },
+  {
+    "env": "STAGING2",
+    "step": " Inconsistency popup detected",
+    "duration_ms": 52
+  },
+  {
+    "env": "STAGING2",
+    "step": "procced with Inconsistency",
+    "duration_ms": 3173
+  },
+  {
+    "env": "STAGING2",
+    "step": "procced to booking ",
+    "duration_ms": 3151
+  },
+  {
+    "env": "STAGING2",
+    "step": "payment header detected ",
+    "duration_ms": 65
+  },
+  {
+    "env": "STAGING2",
+    "step": " select cash option ",
+    "duration_ms": 3210
+  },
+  {
+    "env": "STAGING2",
+    "step": " add cash option ",
+    "duration_ms": 3254
+  },
+  {
+    "env": "STAGING2",
+    "step": " add cash popup ",
+    "duration_ms": 3397
+  },
+  {
+    "env": "STAGING2",
+    "step": " remove payment card ",
+    "duration_ms": 3172
+  },
+  {
+    "env": "STAGING2",
+    "step": " Proceed to Booking (after payment) ",
+    "duration_ms": 3212
+  },
+  {
+    "env": "STAGING2",
+    "step": " click on Confirm  and exit",
+    "duration_ms": 3620
+  },
+  {
+    "env": "STAGING2",
+    "step": " click Retrieve Bookings again ",
+    "duration_ms": 3912
+  },
+  {
+    "env": "STAGING2",
+    "step": " Fill Booking ID  ",
+    "duration_ms": 3262
+  },
+  {
+    "env": "STAGING2",
+    "step": " Search and wait  ",
+    "duration_ms": 3391
+  },
+  {
+    "env": "STAGING2",
+    "step": "load amended items  ",
+    "duration_ms": 3
+  },
+  {
+    "env": "STAGING2",
+    "step": "cancel amended items  ",
+    "duration_ms": 3616
+  },
+  {
+    "env": "STAGING2",
+    "step": "save and continue the cancellation  ",
+    "duration_ms": 5873
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to Selling App  ",
+    "duration_ms": 4451
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to Accounting module ",
+    "duration_ms": 7851
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to customer enquiries",
+    "duration_ms": 3102
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to customer transaction list",
+    "duration_ms": 3132
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click view transaction list",
+    "duration_ms": 3107
+  },
+  {
+    "env": "STAGING2",
+    "step": "Open Selling App",
+    "duration_ms": 3295
+  },
+  {
+    "env": "STAGING2",
+    "step": " Click Retrieve Booking Tab",
+    "duration_ms": 6976
+  },
+  {
+    "env": "STAGING2",
+    "step": "Enter Booking ID",
+    "duration_ms": 3233
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click search",
+    "duration_ms": 3282
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click add items",
+    "duration_ms": 6538
+  },
+  {
+    "env": "STAGING2",
+    "step": "Wait for hotel option appear",
+    "duration_ms": 156
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click on hotel",
+    "duration_ms": 4891
+  },
+  {
+    "env": "STAGING2",
+    "step": "Fill locaton",
+    "duration_ms": 3282
+  },
+  {
+    "env": "STAGING2",
+    "step": "Try to read the popup ID the input owns",
+    "duration_ms": 145
+  },
+  {
+    "env": "STAGING2",
+    "step": "Hotel Search initated",
+    "duration_ms": 3256
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click continue on select passenger",
+    "duration_ms": 3378
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click save and continue on pass.info",
+    "duration_ms": 3388
+  },
+  {
+    "env": "STAGING2",
+    "step": " Inconsistency popup detected",
+    "duration_ms": 100
+  },
+  {
+    "env": "STAGING2",
+    "step": "procced with Inconsistency",
+    "duration_ms": 7524
+  },
+  {
+    "env": "STAGING2",
+    "step": "procced to booking ",
+    "duration_ms": 19536
+  },
+  {
+    "env": "STAGING2",
+    "step": "payment header detected ",
+    "duration_ms": 73
+  },
+  {
+    "env": "STAGING2",
+    "step": " select cash option ",
+    "duration_ms": 3292
+  },
+  {
+    "env": "STAGING2",
+    "step": " add cash option ",
+    "duration_ms": 3211
+  },
+  {
+    "env": "STAGING2",
+    "step": " add cash popup ",
+    "duration_ms": 3285
+  },
+  {
+    "env": "STAGING2",
+    "step": " remove payment card ",
+    "duration_ms": 3176
+  },
+  {
+    "env": "STAGING2",
+    "step": " Proceed to Booking (after payment) ",
+    "duration_ms": 3200
+  },
+  {
+    "env": "STAGING2",
+    "step": " click on Confirm  and exit",
+    "duration_ms": 3632
+  },
+  {
+    "env": "STAGING2",
+    "step": " click Retrieve Bookings again ",
+    "duration_ms": 3666
+  },
+  {
+    "env": "STAGING2",
+    "step": " Fill Booking ID  ",
+    "duration_ms": 3283
+  },
+  {
+    "env": "STAGING2",
+    "step": " Search and wait  ",
+    "duration_ms": 3384
+  },
+  {
+    "env": "STAGING2",
+    "step": "load amended items  ",
+    "duration_ms": 3
+  },
+  {
+    "env": "STAGING2",
+    "step": "cancel amended items  ",
+    "duration_ms": 3538
+  },
+  {
+    "env": "STAGING2",
+    "step": "save and continue the cancellation  ",
+    "duration_ms": 5825
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to Selling App  ",
+    "duration_ms": 4689
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to Accounting module ",
+    "duration_ms": 7808
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to customer enquiries",
+    "duration_ms": 3078
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to customer transaction list",
+    "duration_ms": 3135
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click view transaction list",
+    "duration_ms": 3112
+  },
+  {
+    "env": "SIT1",
+    "step": "Open Selling App",
+    "duration_ms": 3312
+  },
+  {
+    "env": "SIT1",
+    "step": " Click Retrieve Booking Tab",
+    "duration_ms": 5545
+  },
+  {
+    "env": "SIT1",
+    "step": "Enter Booking ID",
+    "duration_ms": 3333
+  },
+  {
+    "env": "SIT1",
+    "step": "Click search",
+    "duration_ms": 14018
+  },
+  {
+    "env": "SIT1",
+    "step": "Click add items",
+    "duration_ms": 7327
+  },
+  {
+    "env": "SIT1",
+    "step": "Wait for hotel option appear",
+    "duration_ms": 146
+  },
+  {
+    "env": "SIT1",
+    "step": "Click on hotel",
+    "duration_ms": 4889
+  },
+  {
+    "env": "SIT1",
+    "step": "Fill locaton",
+    "duration_ms": 3251
+  },
+  {
+    "env": "SIT1",
+    "step": "Try to read the popup ID the input owns",
+    "duration_ms": 211
+  },
+  {
+    "env": "SIT1",
+    "step": "Hotel Search initated",
+    "duration_ms": 3361
+  },
+  {
+    "env": "SIT1",
+    "step": "Click continue on select passenger",
+    "duration_ms": 3362
+  },
+  {
+    "env": "SIT1",
+    "step": "Click save and continue on pass.info",
+    "duration_ms": 3434
+  },
+  {
+    "env": "SIT1",
+    "step": " Inconsistency popup detected",
+    "duration_ms": 54
+  },
+  {
+    "env": "SIT1",
+    "step": "procced with Inconsistency",
+    "duration_ms": 3289
+  },
+  {
+    "env": "SIT1",
+    "step": "procced to booking ",
+    "duration_ms": 5094
+  },
+  {
+    "env": "SIT1",
+    "step": " click on Confirm  and exit",
+    "duration_ms": 3557
+  },
+  {
+    "env": "SIT1",
+    "step": " click Retrieve Bookings again ",
+    "duration_ms": 3676
+  },
+  {
+    "env": "SIT1",
+    "step": " Fill Booking ID  ",
+    "duration_ms": 3233
+  },
+  {
+    "env": "SIT1",
+    "step": " Search and wait  ",
+    "duration_ms": 7324
+  },
+  {
+    "env": "SIT1",
+    "step": "load amended items  ",
+    "duration_ms": 5
+  },
+  {
+    "env": "SIT1",
+    "step": "cancel amended items  ",
+    "duration_ms": 3594
+  },
+  {
+    "env": "SIT1",
+    "step": "save and continue the cancellation  ",
+    "duration_ms": 5614
+  },
+  {
+    "env": "SIT1",
+    "step": "Navigate to Selling App  ",
+    "duration_ms": 23670
+  },
+  {
+    "env": "SIT1",
+    "step": "Navigate to Accounting module ",
+    "duration_ms": 7798
+  },
+  {
+    "env": "SIT1",
+    "step": "Navigate to customer enquiries",
+    "duration_ms": 3118
+  },
+  {
+    "env": "SIT1",
+    "step": "Navigate to customer transaction list",
+    "duration_ms": 3182
+  },
+  {
+    "env": "SIT1",
+    "step": "Click view transaction list",
+    "duration_ms": 3110
+  },
+  {
+    "env": "STAGING2",
+    "step": "Open Selling App",
+    "duration_ms": 3224
+  },
+  {
+    "env": "STAGING2",
+    "step": " Click Retrieve Booking Tab",
+    "duration_ms": 7094
+  },
+  {
+    "env": "STAGING2",
+    "step": "Enter Booking ID",
+    "duration_ms": 3245
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click search",
+    "duration_ms": 3332
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click add items",
+    "duration_ms": 7287
+  },
+  {
+    "env": "STAGING2",
+    "step": "Wait for hotel option appear",
+    "duration_ms": 176
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click on hotel",
+    "duration_ms": 5110
+  },
+  {
+    "env": "STAGING2",
+    "step": "Fill locaton",
+    "duration_ms": 3287
+  },
+  {
+    "env": "STAGING2",
+    "step": "Try to read the popup ID the input owns",
+    "duration_ms": 254
+  },
+  {
+    "env": "STAGING2",
+    "step": "Hotel Search initated",
+    "duration_ms": 3408
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click continue on select passenger",
+    "duration_ms": 3410
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click save and continue on pass.info",
+    "duration_ms": 3382
+  },
+  {
+    "env": "STAGING2",
+    "step": " Inconsistency popup detected",
+    "duration_ms": 78
+  },
+  {
+    "env": "STAGING2",
+    "step": "procced with Inconsistency",
+    "duration_ms": 3254
+  },
+  {
+    "env": "STAGING2",
+    "step": "procced to booking ",
+    "duration_ms": 3642
+  },
+  {
+    "env": "STAGING2",
+    "step": "payment header detected ",
+    "duration_ms": 76
+  },
+  {
+    "env": "STAGING2",
+    "step": " select cash option ",
+    "duration_ms": 3254
+  },
+  {
+    "env": "STAGING2",
+    "step": " add cash option ",
+    "duration_ms": 3205
+  },
+  {
+    "env": "STAGING2",
+    "step": " add cash popup ",
+    "duration_ms": 3392
+  },
+  {
+    "env": "STAGING2",
+    "step": " remove payment card ",
+    "duration_ms": 3150
+  },
+  {
+    "env": "STAGING2",
+    "step": " Proceed to Booking (after payment) ",
+    "duration_ms": 3273
+  },
+  {
+    "env": "STAGING2",
+    "step": " click on Confirm  and exit",
+    "duration_ms": 3712
+  },
+  {
+    "env": "STAGING2",
+    "step": " click Retrieve Bookings again ",
+    "duration_ms": 3896
+  },
+  {
+    "env": "STAGING2",
+    "step": " Fill Booking ID  ",
+    "duration_ms": 3489
+  },
+  {
+    "env": "STAGING2",
+    "step": " Search and wait  ",
+    "duration_ms": 3298
+  },
+  {
+    "env": "STAGING2",
+    "step": "load amended items  ",
+    "duration_ms": 3
+  },
+  {
+    "env": "STAGING2",
+    "step": "cancel amended items  ",
+    "duration_ms": 3684
+  },
+  {
+    "env": "STAGING2",
+    "step": "save and continue the cancellation  ",
+    "duration_ms": 6139
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to Selling App  ",
+    "duration_ms": 4428
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to Accounting module ",
+    "duration_ms": 7862
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to customer enquiries",
+    "duration_ms": 3093
+  },
+  {
+    "env": "STAGING2",
+    "step": "Navigate to customer transaction list",
+    "duration_ms": 3131
+  },
+  {
+    "env": "STAGING2",
+    "step": "Click view transaction list",
+    "duration_ms": 3111
+  }
+]

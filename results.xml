@@ -1,0 +1,143 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="127.231465">
+<testsuite name="AccountingValidation.spec.js" timestamp="2026-01-06T04:54:32.215Z" hostname="" tests="1" failures="1" skipped="0" time="117.222" errors="0">
+<testcase name="Retrieve Booking → Cruise Amendment → Cancel amended → Accounting → GL validation" classname="AccountingValidation.spec.js" time="117.222">
+<failure message="AccountingValidation.spec.js:833:1 Retrieve Booking → Cruise Amendment → Cancel amended → Accounting → GL validation" type="FAILURE">
+<![CDATA[  AccountingValidation.spec.js:833:1 › Retrieve Booking → Cruise Amendment → Cancel amended → Accounting → GL validation › Open Selling App 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('div.bkg_data_hldr')
+    Expected: visible
+    Error: strict mode violation: locator('div.bkg_data_hldr') resolved to 4 elements:
+        1) <div class="bkg_data_hldr">…</div> aka getByText('City Tour Europe ACT011s | 12')
+        2) <div class="bkg_data_hldr">…</div> aka getByText('Hilton Tokyo Narita Airport Oslo HTL 00123 | Economy | PR 0023 | 2 Rooms')
+        3) <div class="bkg_data_hldr">…</div> aka getByText('Magnificient Europe Luxury Cruise Europe | A1, A2 | Standard - 502 | STD > DLX')
+        4) <div class="bkg_data_hldr">…</div> aka getByText('SEA DXB DL 323 | 12 PAX |')
+
+    Call log:
+      - Expect "toBeVisible" with timeout 30000ms
+      - waiting for locator('div.bkg_data_hldr')
+
+
+      874 |   await sellingAppPage.waitForLoadState('domcontentloaded');
+      875 |   await sellingAppPage.waitForLoadState('networkidle');
+    > 876 |   await expect(sellingAppPage.locator('div.bkg_data_hldr')).toBeVisible({ timeout: 30000 });
+          |                                                             ^
+      877 | }, { page, testInfo, consoleCollector, attachOnSuccess: true });
+      878 |
+      879 | // Now just use `sellingAppPage` everywhere below
+        at withStep.page.page (C:\Users\b8tlo\Downloads\playwright_test(latest) 2\playwright_test\tests\AccountingValidation.spec.js:876:61)
+        at C:\Users\b8tlo\Downloads\playwright_test(latest) 2\playwright_test\tests\AccountingValidation.spec.js:95:22
+        at withStep (C:\Users\b8tlo\Downloads\playwright_test(latest) 2\playwright_test\tests\AccountingValidation.spec.js:93:10)
+        at C:\Users\b8tlo\Downloads\playwright_test(latest) 2\playwright_test\tests\AccountingValidation.spec.js:864:1
+
+    attachment #2: Open Selling App-dom.html (text/html) ───────────────────────────────────────────
+    <!DOCTYPE html><html xmlns="http://www.w3c.org/1999/xhtml" xmlns:urlresolve="http://www.ibsplc.com/sprout/tags/resourceLoader" xmlns:ui="http://www.ibsplc.com/sprout/tags/template" xmlns:util="http://www.ibsplc.com/sprout/tags/util" xmlns:cc="http://www.ibsplc.com/sprout/tags/angular" xmlns:mtutil="...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #7: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #8: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\video-1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('div.bkg_data_hldr')
+    Expected: visible
+    Error: strict mode violation: locator('div.bkg_data_hldr') resolved to 4 elements:
+        1) <div class="bkg_data_hldr">…</div> aka getByText('City Tour Europe ACT011s | 12')
+        2) <div class="bkg_data_hldr">…</div> aka getByText('Hilton Tokyo Narita Airport Oslo HTL 00123 | Economy | PR 0023 | 2 Rooms')
+        3) <div class="bkg_data_hldr">…</div> aka getByText('Magnificient Europe Luxury Cruise Europe | A1, A2 | Standard - 502 | STD > DLX')
+        4) <div class="bkg_data_hldr">…</div> aka getByText('SEA DXB DL 323 | 12 PAX |')
+
+    Call log:
+      - Expect "toBeVisible" with timeout 30000ms
+      - waiting for locator('div.bkg_data_hldr')
+
+
+      874 |   await sellingAppPage.waitForLoadState('domcontentloaded');
+      875 |   await sellingAppPage.waitForLoadState('networkidle');
+    > 876 |   await expect(sellingAppPage.locator('div.bkg_data_hldr')).toBeVisible({ timeout: 30000 });
+          |                                                             ^
+      877 | }, { page, testInfo, consoleCollector, attachOnSuccess: true });
+      878 |
+      879 | // Now just use `sellingAppPage` everywhere below
+        at withStep.page.page (C:\Users\b8tlo\Downloads\playwright_test(latest) 2\playwright_test\tests\AccountingValidation.spec.js:876:61)
+        at C:\Users\b8tlo\Downloads\playwright_test(latest) 2\playwright_test\tests\AccountingValidation.spec.js:95:22
+        at withStep (C:\Users\b8tlo\Downloads\playwright_test(latest) 2\playwright_test\tests\AccountingValidation.spec.js:93:10)
+        at C:\Users\b8tlo\Downloads\playwright_test(latest) 2\playwright_test\tests\AccountingValidation.spec.js:864:1
+
+    attachment #2: Open Selling App-dom.html (text/html) ───────────────────────────────────────────
+    <!DOCTYPE html><html xmlns="http://www.w3c.org/1999/xhtml" xmlns:urlresolve="http://www.ibsplc.com/sprout/tags/resourceLoader" xmlns:ui="http://www.ibsplc.com/sprout/tags/template" xmlns:util="http://www.ibsplc.com/sprout/tags/util" xmlns:cc="http://www.ibsplc.com/sprout/tags/angular" xmlns:mtutil="...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #5: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #7: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\video-1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #8: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\error-context.md
+
+    attachment #10: trace (application/zip) ────────────────────────────────────────────────────────
+    ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\test-failed-2.png]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\video.webm]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\video-1.webm]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation\error-context.md]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\test-failed-2.png]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\video-1.webm]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\AccountingValidation-Retri-f6640--Accounting-→-GL-validation-retry1\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

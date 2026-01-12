@@ -1,0 +1,35 @@
+🟧 [ACTION 2026-01-12T09:42:48.241Z] Perform Cruise Amendment
+📄 [JSON  2026-01-12T09:44:09.080Z] GrossAfterAmend:
+{
+  "currency": "EUR",
+  "amount": 6235,
+  "raw": "EUR 6,235.00"
+}
+📄 [JSON  2026-01-12T09:44:31.007Z] Input:
+{
+  "envName": "sit1",
+  "product": "Activity",
+  "bookingId": "BQ2222",
+  "location": "Miami",
+  "currency": "EUR",
+  "paymentMethod": "Cash",
+  "amendedItemName": "JAN5",
+  "amendedItemType": "Hotel"
+}
+📄 [JSON  2026-01-12T09:45:43.996Z] Reason-Booking Amendment:
+{
+  "error": "Required row not found: Invoice + OPEN",
+  "input": {
+    "envName": "sit1",
+    "product": "Activity",
+    "bookingId": "BQ2222",
+    "location": "Miami",
+    "currency": "EUR",
+    "paymentMethod": "Cash",
+    "amendedItemName": "JAN5",
+    "amendedItemType": "Hotel"
+  },
+  "expectedOutcome": "Invoice + OPEN present; correct GL accounts; DR=CR; Audit captured",
+  "actualOutcome": "Invoice + OPEN NOT FOUND; GL N/A",
+  "status": "FAILED"
+}

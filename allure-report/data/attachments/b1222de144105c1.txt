@@ -1,0 +1,3 @@
+FAILED
+Required row not found: Invoice + OPEN
+Invoice + OPEN NOT FOUND; GL N/A

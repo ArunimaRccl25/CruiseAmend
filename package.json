@@ -1,0 +1,38 @@
+{
+  "name": "playwright_test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "emailUtils.js",
+  "type": "module",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "exceljs": "^4.4.0",
+    "imapflow": "^1.1.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.3",
+    "cross-env": "^10.1.0",
+    "playwright": "^1.57.0"
+  },
+  "scripts": {
+    "login:sit1": "cross-env TEST_ENV=sit1 node scripts/recordAuth.js",
+    "test:sit1": "cross-env TEST_ENV=sit1 npx playwright test",
+    "test:sit2": "cross-env TEST_ENV=sit2 npx playwright test",
+    "test:staging2": "cross-env TEST_ENV=staging2 npx playwright test",
+    
+  "allure:generate": "allure generate --clean allure-results -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results"
+
+    
+  }
+}

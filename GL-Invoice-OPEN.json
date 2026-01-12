@@ -1,0 +1,29 @@
+{
+  "tag": "Invoice-OPEN",
+  "glLines": [
+    {
+      "accountName": "DR - 43270 / R,Arjun",
+      "drcr": "DR",
+      "amountText": "57,554.48",
+      "amount": 57554.48
+    },
+    {
+      "accountName": "CR - TCA / Travel Control Account",
+      "drcr": "CR",
+      "amountText": "57,554.48",
+      "amount": 57554.48
+    }
+  ],
+  "totals": {
+    "totalDR": 57554.48,
+    "totalCR": 57554.48
+  },
+  "audit": {
+    "journalDate": "26-Dec-25",
+    "datePosted": "26-Dec-25",
+    "timePosted": "11:59:36",
+    "postedBy": "arunimasuresh@rccl.com",
+    "postedLocationIP": "10.72.206.100",
+    "transactionPeriodYear": "12/2025"
+  }
+}

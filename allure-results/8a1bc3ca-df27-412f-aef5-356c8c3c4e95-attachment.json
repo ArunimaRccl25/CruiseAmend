@@ -1,0 +1,16 @@
+{
+  "error": "Required row not found: Invoice + OPEN",
+  "input": {
+    "envName": "sit1",
+    "product": "Activity",
+    "bookingId": "BQ2222",
+    "location": "Miami",
+    "currency": "EUR",
+    "paymentMethod": "Cash",
+    "amendedItemName": "JAN5",
+    "amendedItemType": "Hotel"
+  },
+  "expectedOutcome": "Invoice  + OPEN present; correct GL accounts ; Audit captured",
+  "actualOutcome": "Invoice + OPEN NOT FOUND; GL N/A",
+  "status": "FAILED"
+}

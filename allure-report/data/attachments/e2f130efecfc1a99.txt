@@ -1,0 +1,10 @@
+[2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: locator('.ui-grid-row, [role="row"]').filter({ has: locator('div.ui-grid-cell-contents').filter({ hasText: 'Invoice' }) }).filter({ has: locator('div.ui-grid-cell-contents').filter({ hasText: 'OPEN' }) }).first()
+Expected: visible
+Timeout: 30000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" with timeout 30000ms[22m
+[2m  - waiting for locator('.ui-grid-row, [role="row"]').filter({ has: locator('div.ui-grid-cell-contents').filter({ hasText: 'Invoice' }) }).filter({ has: locator('div.ui-grid-cell-contents').filter({ hasText: 'OPEN' }) }).first()[22m
